@@ -31,4 +31,15 @@ There are fascinating ways to use the fundamentals of programming. Access modifi
 
 ***
 
-First let's do the REST-API stuff. We'll do the real-time stuff after that. So, where do we start the design from? Database models or Architecture?
+First let's do the REST-API stuff. We'll do the real-time stuff after that. So, where do we start the design from? Database models or Code Architecture?
+It's just like the chicken and the egg question. But in this case, I think I can go with the database first design. reason:
+- I think "code first" will be a clever idea if we are prototyping and we don't have a clear requirement.
+- We have a clear requirement (yes there will be changes down the road).
+
+## Database design
+Let's go through the behavior of the application. There will be a host (it's a user who conducts the contest). The host decides the theme for a particular contest period. So, the important thing here is, theme and contest period are closely related. It might as well be kept on the same table. Let's think ... is there anything related to this?? well... You could say that every photo uploaded by a user is linked to this contest. But since this is a relational database, we can just reference the theme/contest table using a foreign key. Let's visualize it. Which is what I like
+
+![image](https://user-images.githubusercontent.com/11271119/163241298-605c9958-3793-4120-9397-250a2a545eb9.png)
+![image](https://user-images.githubusercontent.com/11271119/163242148-e5b047de-e680-42e5-9ed4-aab66dbb0b36.png)
+
+
