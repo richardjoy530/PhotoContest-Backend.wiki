@@ -12,7 +12,7 @@
 #### Admin
 - As an admin I want full control of editing all the records.
 ***
-
+# Design
 ## Motivation
 The motivation behind writing this blog is that I was not satisfied with the current database and code architecture design. It felt like this design is not apt for my requirements. It was overkill or over engineered. It was generic layered architecture. Don't get me wrong, I'm not against layered architecture (Monolith💀). Infact, I will be continuing with layered architecture with some modifications. 
 
