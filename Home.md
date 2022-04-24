@@ -56,5 +56,11 @@ And this might be the butter of the application. In a contest, a user can select
 ![image](https://user-images.githubusercontent.com/11271119/163258367-6074f166-5383-4488-8b27-26dd7728d5cf.png)
 ![image](https://user-images.githubusercontent.com/11271119/163258492-7586b884-c2eb-4f6b-9ecf-77aa8a02c5ee.png)
 
+### Score data
+I can save the score of each submission in a different table. Whenever someone votes on a submission, its score table gets updated. And the UI can fetch this table to display each score. Let's call it _Score_, it will have a submission id referring to which submission's score it is and a score to save the score value. Pretty straightforward stuff.
 
-
+I am not fully sure if I should use another table or just save the score in the submission table itself. The reason I went with a separate table is that:
+* I want to treat score calculation independently, 
+* I don't want to intertwine this logic with the submission details
+* I plan to use notification mechanisms to update the clients with the score in Realtime(gRPC or SingnalR).
+The
