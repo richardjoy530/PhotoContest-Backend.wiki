@@ -62,5 +62,13 @@ I can save the score of each submission in a different table. Whenever someone v
 I am not fully sure if I should use another table or just save the score in the submission table itself. The reason I went with a separate table is that:
 * I want to treat score calculation independently, 
 * I don't want to intertwine this logic with the submission details
-* I plan to use notification mechanisms to update the clients with the score in Realtime(gRPC or SingnalR).
-The
+* I plan to use notification mechanisms to update the clients with the score in Realtime (gRPC or SingnalR).
+
+The last point is the main reason I am inclined to decoupling score detail from submission table. But still all these can also be achieved in other way too. I think these are the type of decisions that one can take from experience.
+
+![image](https://user-images.githubusercontent.com/11271119/164978143-d9621b6a-d52e-49ab-9082-3e2faea8d32e.png)
+![image](https://user-images.githubusercontent.com/11271119/164978194-ceecf563-94c3-4aae-b1fd-71205ae57b86.png)
+
+### File Table
+
+This is the last important piece of the database remaining. This is a simple one. Basically, it maps the fileId to the respective file, in our case it's the image.
