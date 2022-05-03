@@ -72,3 +72,6 @@ The last point is the main reason I am inclined to decoupling score detail from 
 ### File Table
 
 This is the last important piece of the database remaining. This is a simple one. Basically, it maps the fileId to the respective file, in our case it's the image.
+
+![image](https://user-images.githubusercontent.com/11271119/166464443-bb939361-a7f9-444d-98b7-e8df09db2de5.png)
+![image](https://user-images.githubusercontent.com/11271119/166464679-97097eb7-9520-41a4-a203-6edb6df03fb4.png)
